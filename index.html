@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Password generator</title>
+  </head>
+  <body>
+    <section>
+      <h1>Generate a random password</h1>
+      <div class="generatePass">
+        <div class="pass-display">
+          <input id="passInput" type="text" readonly />
+          <div class="buttons">
+            <button
+              id="generateBtn"
+              class="icon-btn"
+              aria-label="Regenerate password"
+            >
+              <i class="fa-solid fa-repeat"></i>
+            </button>
+            <button id="copyBtn" class="copy-btn">
+              Copy Password
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="slider-section">
+          <label
+            class="label-style"
+            id="sliderLabel"
+            for="slider"
+            >Password Length
+          </label>
+          <input
+            id="slider"
+            class="slider"
+            type="range"
+            min="1"
+            max="50"
+          />
+        </div>
+
+        <div class="Characters-section">
+          <label class="label-style" for="Characters"
+            >Characters Used</label
+          >
+          <div class="Characters">
+            <div class="labels">
+              <label for="uppercase">Uppercase</label>
+              <input
+                type="checkbox"
+                name="Uppercase"
+                id="uppercase"
+              />
+            </div>
+
+            <div class="labels">
+              <label for="lowercase">Lowercase</label>
+              <input
+                type="checkbox"
+                name="Lowercase"
+                id="lowercase"
+              />
+            </div>
+
+            <div class="labels">
+              <label for="numbers">Numbers</label>
+              <input
+                type="checkbox"
+                name="Numbers"
+                id="numbers"
+              />
+            </div>
+
+            <div class="labels">
+              <label for="symbols">symbols</label>
+              <input
+                type="checkbox"
+                name="symbols"
+                id="symbols"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
